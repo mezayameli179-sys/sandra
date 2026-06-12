@@ -1,0 +1,363 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fcfcfc;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #bc9c64; /* Dorado elegante */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #bc9c64;
+}
+
+.btn-nav {
+    text-decoration: none;
+    background-color: #bc9c64;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.btn-nav:hover {
+    background-color: #a48450;
+}
+
+/* --- HERO SECTION & BOOKING BAR --- */
+.hero {
+    position: relative;
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('HOTEL\ MOLLEBAMBA.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+/* Barra de Reserva */
+.booking-bar {
+    position: absolute;
+    bottom: -40px;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 85%;
+    max-width: 1000px;
+}
+
+.booking-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 150px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    color: #333;
+    outline: none;
+}
+
+.btn-search {
+    background-color: #222;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: background 0.3s;
+    height: 43px;
+}
+
+.btn-search:hover {
+    background-color: #bc9c64;
+}
+
+/* --- SECCIONES COMUNES (Títulos) --- */
+section {
+    padding: 100px 8% 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+/* --- SERVICIOS --- */
+.services {
+    background-color: #f7f7f7;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: #bc9c64;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.service-card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* --- HABITACIONES --- */
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.room-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.room-img {
+    height: 240px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-info {
+    padding: 25px;
+}
+
+.room-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.room-info p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.room-price {
+    font-size: 0.9rem;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.room-price span {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #bc9c64;
+    font-family: 'Playfair Display', serif;
+}
+
+.btn-room {
+    display: inline-block;
+    text-decoration: none;
+    color: #222;
+    border: 1px solid #222;
+    padding: 10px 20px;
+    width: 100%;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-room:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #111;
+    color: #fff;
+    padding: 60px 8% 20px 8%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 40px;
+}
+
+.footer-info h3 {
+    letter-spacing: 2px;
+    color: #bc9c64;
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.footer-socials a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #bc9c64;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #555;
+}
+
+/* --- RESPONSIVO (Adaptabilidad Móvil) --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+    .booking-bar {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+    .booking-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .btn-search {
+        width: 100%;
+    }
+    section {
+        padding: 60px 5%;
+    }
+}

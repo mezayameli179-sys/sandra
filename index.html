@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon Resort & Spa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">GRAND HORIZON</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#habitaciones">Habitaciones</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="#reservar" class="btn-nav">Reservar Ahora</a>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El Paraíso Te Espera</h1>
+            <p>Descubre el lujo, la comodidad y una vista inolvidable al océano.</p>
+        </div>
+        
+        <div id="reservar" class="booking-bar">
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="checkin">Check-in</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="form-group">
+                    <label for="checkout">Check-out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="form-group">
+                    <label for="huespedes">Huéspedes</label>
+                    <select id="huespedes">
+                        <option value="1">1 Adulto</option>
+                        <option value="2" selected>2 Adultos</option>
+                        <option value="3">3 Adultos</option>
+                        <option value="4">Familia (4+)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search">Buscar Disponibilidad</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="servicios" class="services">
+        <h2>Experiencias Exclusivas</h2>
+        <p class="subtitle">Todo lo necesario para una estadía perfecta</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-swimming-pool"></i>
+                <h3>Piscina Infinita</h3>
+                <p>Relájate en nuestra piscina climatizada con vista panorámica al mar.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-spa"></i>
+                <h3>Spa & Wellness</h3>
+                <p>Masajes terapéuticos y tratamientos de belleza para renovar tu cuerpo.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>Restaurante Gourmet</h3>
+                <p>Platos internacionales preparados por chefs galardonados de alta cocina.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-wifi"></i>
+                <h3>Wi-Fi Premium</h3>
+                <p>Conexión de alta velocidad en todas las habitaciones y áreas comunes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="habitaciones" class="rooms">
+        <h2>Nuestras Habitaciones</h2>
+        <p class="subtitle">Diseñadas para el máximo confort y descanso</p>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('HOTEL\ MOLLEBAMBA.jpg');"></div>
+                <div class="room-info">
+                    <h3>Habitación Deluxe Vista al Mar</h3>
+                    <p>1 Cama King, Balcón privado, Minibar y Jacuzzi.</p>
+                    <div class="room-price">Desde <span>S/. 150.00</span> / noche</div>
+                    <a href="#" class="btn-room">Ver Detalles</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="room-info">
+                    <h3>Suite Familiar Premium</h3>
+                    <p>2 Camas Queen, Sala de estar, Cocina equipada y 2 baños.</p>
+                    <div class="room-price">Desde <span>$240</span> / noche</div>
+                    <a href="#" class="btn-room">Ver Detalles</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="room-info">
+                    <h3>Penthouse Presidencial</h3>
+                    <p>Piso privado, Piscina propia, Servicio de mayordomo 24/7.</p>
+                    <div class="room-price">Desde <span>$450</span> / noche</div>
+                    <a href="#" class="btn-room">Ver Detalles</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>GRAND HORIZON</h3>
+                <p>Av. Paraíso Azul 456, Playa del Carmen, México</p>
+                <p>Tel: +52 998 123 4567 | info@grandhorizon.com</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Grand Horizon Resort. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
